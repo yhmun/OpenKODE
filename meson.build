@@ -53,6 +53,30 @@ incs = [
 
 srcs = files(
     'src/application.c',
+    'src/attribute.c',
+    'src/bluetooth.c',
+    'src/debug.c',
+    'src/dxtcomp.c',
+    'src/error.c',
+    'src/event.c',
+    'src/file.c',
+    'src/float64.c',
+    'src/formatted.c',
+    'src/imgdec.c',
+    'src/io.c',
+    'src/locale.c',
+    'src/math.c',
+    'src/memory.c',
+    'src/perfcounter.c',
+    'src/socket.c',
+    'src/string.c',
+    'src/thread.c',
+    'src/thread_storage.c',
+    'src/time.c',
+    'src/timer.c',
+    'src/tls.c',
+    'src/utility.c',
+    'src/window.c',
 )
 
 conf_data = configuration_data()
